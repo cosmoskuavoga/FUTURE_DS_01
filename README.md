@@ -1,1 +1,3 @@
 # FUTURE_DS_01
+E-Commerce Dashboard – Power BI
+A data-driven analytical dashboard designed to explore and interpret e-commerce performance at multiple levels. The model aggregates and visualizes key KPIs—sales volume, profitability, and customer distribution—while enabling drill-down analysis by product, customer segment, region, and time period. Temporal trend analysis highlights seasonal patterns, while geographic mapping uncovers regional sales disparities. This dashboard serves as a decision-support tool, enabling stakeholders to identify growth opportunities, optimize product mix, and refine market strategies through evidence-based insights.
